@@ -1,0 +1,181 @@
+{
+    "defaults": {
+        "bug_fix": "deepseek/deepseek-v3.2",
+        "frontend": "google/gemini-3-flash-preview",
+        "architecture": "openai/gpt-4o",
+        "coding": "deepseek/deepseek-v3.2",
+        "brainstorming": "google/gemini-3-flash-preview",
+        "research": "google/gemini-3-flash-preview",
+        "planning": "openai/gpt-4o",
+        "marketing": "openai/gpt-4o",
+        "monetization": "openai/gpt-4o",
+        "general": "google/gemini-3-flash-preview"
+    },
+    "fan_out": [
+        "deepseek/deepseek-v3.2",
+        "google/gemini-3-flash-preview",
+        "openai/gpt-4o"
+    ],
+    "categories": {
+        "bug_fix": {
+            "description": "Bug fixes, complex logic diagnosis, deep debugging",
+            "keywords": [
+                "bug",
+                "fix",
+                "error",
+                "crash",
+                "broken",
+                "failing",
+                "debug",
+                "issue",
+                "wrong",
+                "not working",
+                "loop"
+            ]
+        },
+        "frontend": {
+            "description": "UI/UX, frontend design, CSS, React, layouts, accessibility",
+            "keywords": [
+                "frontend",
+                "UI",
+                "UX",
+                "CSS",
+                "React",
+                "component",
+                "layout",
+                "style",
+                "responsive",
+                "looks bad",
+                "accessibility",
+                "animation",
+                "Tailwind"
+            ]
+        },
+        "architecture": {
+            "description": "System design, architecture, patterns, structure, security, infrastructure",
+            "keywords": [
+                "architecture",
+                "structure",
+                "pattern",
+                "system design",
+                "scale",
+                "database",
+                "API",
+                "schema",
+                "microservice",
+                "infrastructure",
+                "security",
+                "refactor",
+                "migration"
+            ]
+        },
+        "coding": {
+            "description": "General code generation, writing new functions, boilerplate",
+            "keywords": [
+                "write",
+                "create",
+                "generate",
+                "code",
+                "function",
+                "script",
+                "implement",
+                "algorithm",
+                "utility"
+            ]
+        },
+        "brainstorming": {
+            "description": "Ideation, creative lateral thinking, planning out new features",
+            "keywords": [
+                "brainstorm",
+                "ideas",
+                "think",
+                "conceptualize",
+                "what if",
+                "explore",
+                "creative",
+                "innovate",
+                "possibilities"
+            ]
+        },
+        "research": {
+            "description": "Market research, competitive analysis, technology evaluation, due diligence",
+            "keywords": [
+                "research",
+                "compare",
+                "evaluate",
+                "benchmark",
+                "analysis",
+                "alternatives",
+                "competitive",
+                "landscape",
+                "pros and cons",
+                "tradeoffs",
+                "investigate",
+                "survey",
+                "state of the art"
+            ]
+        },
+        "planning": {
+            "description": "Project planning, roadmaps, milestones, timelines, resource allocation, sprint planning",
+            "keywords": [
+                "plan",
+                "roadmap",
+                "milestone",
+                "timeline",
+                "schedule",
+                "sprint",
+                "backlog",
+                "prioritize",
+                "scope",
+                "estimate",
+                "deadline",
+                "deliverable",
+                "phased",
+                "rollout"
+            ]
+        },
+        "marketing": {
+            "description": "Go-to-market strategy, positioning, messaging, growth, SEO, content marketing, user acquisition",
+            "keywords": [
+                "marketing",
+                "go-to-market",
+                "GTM",
+                "positioning",
+                "messaging",
+                "brand",
+                "audience",
+                "growth",
+                "SEO",
+                "content strategy",
+                "acquisition",
+                "funnel",
+                "launch",
+                "campaign",
+                "social media",
+                "outreach"
+            ]
+        },
+        "monetization": {
+            "description": "Revenue models, pricing strategy, subscriptions, SaaS, freemium, payments, business model",
+            "keywords": [
+                "monetize",
+                "monetization",
+                "pricing",
+                "revenue",
+                "subscription",
+                "SaaS",
+                "freemium",
+                "paywall",
+                "tier",
+                "business model",
+                "profit",
+                "margin",
+                "payment",
+                "billing",
+                "license",
+                "upsell",
+                "conversion"
+            ]
+        }
+    }
+}
